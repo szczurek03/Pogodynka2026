@@ -24,6 +24,10 @@ security:
                 check_path: app_login
             logout:
                 path: app_logout
+            login_throttling:
+                max_attempts: 2
+
+
 
 
             # Activate different ways to authenticate:
